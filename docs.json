@@ -8,12 +8,6 @@
       "properties": [
         {
           "type": "namespace",
-          "name": "utils eVisit Utility Functions",
-          "functions": [],
-          "properties": []
-        },
-        {
-          "type": "namespace",
           "name": "data",
           "functions": [
             {
@@ -40,7 +34,7 @@
                     {
                       "type": "type",
                       "name": "Number",
-                      "desc": "This is a bitwise combination of flags. Flags include: devoir.data.extend.DEEP, devoir.data.extend.NO_OVERWRITE, and devoir.data.extend.FILTER. If the 'FILTER' flag is specified the 2nd argument is expected to be a function to assist in which keys to copy"
+                      "desc": "This is a bitwise combination of flags. Flags include: evisit-core-js.data.extend.DEEP, evisit-core-js.data.extend.NO_OVERWRITE, and evisit-core-js.data.extend.FILTER. If the 'FILTER' flag is specified the 2nd argument is expected to be a function to assist in which keys to copy"
                     }
                   ]
                 },
@@ -181,16 +175,16 @@
               "see": [
                 {
                   "type": "see",
-                  "path": "devoir.utils.extract",
-                  "fullPath": "function:devoir.utils.extract"
+                  "path": "evisit-core-js.utils.extract",
+                  "fullPath": "function:evisit-core-js.utils.extract"
                 },
                 {
                   "type": "see",
-                  "path": "devoir.data.toLookup",
-                  "fullPath": "function:devoir.data.toLookup"
+                  "path": "evisit-core-js.data.toLookup",
+                  "fullPath": "function:evisit-core-js.data.toLookup"
                 }
               ],
-              "desc": "Extracts elements from an Array of Objects (not parts from a String). This is not the same as @@@function:devoir.utils.extract@@@",
+              "desc": "Extracts elements from an Array of Objects (not parts from a String). This is not the same as @@@function:evisit-core-js.utils.extract@@@",
               "returns": {
                 "type": "return",
                 "types": [
@@ -257,8 +251,8 @@
               "see": [
                 {
                   "type": "see",
-                  "path": "devoir.data.extract",
-                  "fullPath": "function:devoir.data.extract"
+                  "path": "evisit-core-js.data.extract",
+                  "fullPath": "function:evisit-core-js.data.extract"
                 }
               ],
               "examples": [
@@ -270,6 +264,12 @@
               ]
             }
           ],
+          "properties": []
+        },
+        {
+          "type": "namespace",
+          "name": "utils eVisit Utility Functions",
+          "functions": [],
           "properties": []
         }
       ]
