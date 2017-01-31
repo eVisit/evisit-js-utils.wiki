@@ -1,0 +1,3 @@
+### <a href="Type_evisit_core_js_data_extract_args_object.md#type-Object"></a>(Object) parameter args...
+
+

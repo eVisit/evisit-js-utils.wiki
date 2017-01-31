@@ -1,0 +1,1 @@
+## <a href="Namespace_evisit_core_js_utils.md#namespace-utils"></a>namespace utils
