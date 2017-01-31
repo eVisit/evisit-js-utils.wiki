@@ -1,1 +1,0 @@
-## <a href="Namespace_devoir.md#namespace-devoir"></a>namespace devoir
