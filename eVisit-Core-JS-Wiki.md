@@ -1,0 +1,1 @@
+Welcome to the evisit-core-js wiki!
