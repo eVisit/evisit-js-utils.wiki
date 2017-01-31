@@ -1,0 +1,278 @@
+{
+  "type": "global",
+  "properties": [
+    {
+      "type": "namespace",
+      "name": "evisit-core-js",
+      "functions": [],
+      "properties": [
+        {
+          "type": "namespace",
+          "name": "utils eVisit Utility Functions",
+          "functions": [],
+          "properties": []
+        },
+        {
+          "type": "namespace",
+          "name": "data",
+          "functions": [
+            {
+              "type": "function",
+              "visibility": "protected",
+              "parameters": [
+                {
+                  "type": "parameter",
+                  "optional": true,
+                  "name": "flags",
+                  "types": [
+                    {
+                      "type": "type",
+                      "name": "Object",
+                      "desc": "Will be considered the first of <b>args</b>",
+                      "visibility": "public",
+                      "properties": []
+                    },
+                    {
+                      "type": "type",
+                      "name": "Boolean",
+                      "desc": "If true this is a deep copy"
+                    },
+                    {
+                      "type": "type",
+                      "name": "Number",
+                      "desc": "This is a bitwise combination of flags. Flags include: devoir.data.extend.DEEP, devoir.data.extend.NO_OVERWRITE, and devoir.data.extend.FILTER. If the 'FILTER' flag is specified the 2nd argument is expected to be a function to assist in which keys to copy"
+                    }
+                  ]
+                },
+                {
+                  "type": "parameter",
+                  "optional": true,
+                  "name": "args...",
+                  "types": [
+                    {
+                      "type": "type",
+                      "name": "Object",
+                      "desc": "Objects to copy into base object. First object in the argument list is the base object.",
+                      "visibility": "public",
+                      "properties": []
+                    },
+                    {
+                      "type": "type",
+                      "name": "Function",
+                      "desc": "If the second argument is a function and the bitwise flag \"FILTER\" is set then this function will be the callback used to filter the keys of objects during copy",
+                      "visibility": "protected",
+                      "parameters": [
+                        {
+                          "type": "parameter",
+                          "optional": false,
+                          "name": "key",
+                          "types": [
+                            {
+                              "type": "type",
+                              "name": "String",
+                              "desc": "Key of object(s) being copied"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "parameter",
+                          "optional": false,
+                          "name": "value",
+                          "types": [
+                            {
+                              "type": "type",
+                              "name": "*",
+                              "desc": "Value being copied"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "parameter",
+                          "optional": false,
+                          "name": "src",
+                          "types": [
+                            {
+                              "type": "type",
+                              "name": "Object",
+                              "desc": "Objects to copy into base object. First object in the argument list is the base object.",
+                              "visibility": "public",
+                              "properties": []
+                            }
+                          ]
+                        },
+                        {
+                          "type": "parameter",
+                          "optional": false,
+                          "name": "dstValue",
+                          "types": [
+                            {
+                              "type": "type",
+                              "name": "*",
+                              "desc": "Value of same key at destination, if any"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "parameter",
+                          "optional": false,
+                          "name": "dst",
+                          "types": [
+                            {
+                              "type": "type",
+                              "name": "Object",
+                              "desc": "Objects to copy into base object. First object in the argument list is the base object.",
+                              "visibility": "public",
+                              "properties": []
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "name": "extend",
+              "desc": "Extend (copy) objects into base object. This should ALWAYS be used instead of jQuery.extend\n\tbecause it is faster, and more importantly because it WILL NOT mangle instantiated\n\tsub-objects.",
+              "returns": {
+                "type": "return",
+                "types": [
+                  {
+                    "type": "type",
+                    "name": "Object",
+                    "visibility": "public",
+                    "properties": [],
+                    "desc": "Base object with all other objects merged into it"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "function",
+              "visibility": "protected",
+              "parameters": [
+                {
+                  "type": "parameter",
+                  "optional": false,
+                  "name": "key",
+                  "types": [
+                    {
+                      "type": "type",
+                      "name": "String",
+                      "desc": "Key to extract from all objects"
+                    }
+                  ]
+                },
+                {
+                  "type": "parameter",
+                  "optional": true,
+                  "name": "args...",
+                  "types": [
+                    {
+                      "type": "type",
+                      "name": "Object",
+                      "desc": "Array(s) to extract from",
+                      "visibility": "public",
+                      "properties": []
+                    }
+                  ]
+                }
+              ],
+              "name": "extract",
+              "see": [
+                {
+                  "type": "see",
+                  "path": "devoir.utils.extract",
+                  "fullPath": "function:devoir.utils.extract"
+                },
+                {
+                  "type": "see",
+                  "path": "devoir.data.toLookup",
+                  "fullPath": "function:devoir.data.toLookup"
+                }
+              ],
+              "desc": "Extracts elements from an Array of Objects (not parts from a String). This is not the same as @@@function:devoir.utils.extract@@@",
+              "returns": {
+                "type": "return",
+                "types": [
+                  {
+                    "type": "type",
+                    "name": "Object",
+                    "visibility": "public",
+                    "properties": [],
+                    "desc": "Array of extracted properties. If the property wasn't found the array element will be 'undefined'."
+                  }
+                ]
+              },
+              "examples": [
+                {
+                  "type": "example",
+                  "language": "javascript",
+                  "example": "var myParts = extract('id', [\n {\n   id:'derp',\n   field: 'derp'\n },\n {\n   id:'dog',\n   field: 'dog'\n },\n {\n   id:'cat',\n   field: 'cat'\n }\n], [\n {\n   id:'another',\n   field: 'another'\n },\n {\n   id:'field',\n   field: 'field'\n }\n]);\nmyParts === ['derp','dog','cat','another','field'];"
+                }
+              ]
+            },
+            {
+              "type": "function",
+              "visibility": "protected",
+              "parameters": [
+                {
+                  "type": "parameter",
+                  "optional": false,
+                  "name": "key",
+                  "types": [
+                    {
+                      "type": "type",
+                      "name": "String",
+                      "desc": "Key to match on all objects. If key is undefined or null, the index will be used instead."
+                    }
+                  ]
+                },
+                {
+                  "type": "parameter",
+                  "optional": false,
+                  "name": "data",
+                  "types": [
+                    {
+                      "type": "type",
+                      "name": "Array",
+                      "desc": "Array to create map from"
+                    }
+                  ]
+                }
+              ],
+              "name": "toLookup",
+              "desc": "This takes an Array and returns a reference map for quick lookup.",
+              "returns": {
+                "type": "return",
+                "types": [
+                  {
+                    "type": "type",
+                    "name": "Object",
+                    "visibility": "public",
+                    "properties": [],
+                    "desc": "Each key in the object will be the value in the Array specified by 'key'"
+                  }
+                ]
+              },
+              "see": [
+                {
+                  "type": "see",
+                  "path": "devoir.data.extract",
+                  "fullPath": "function:devoir.data.extract"
+                }
+              ],
+              "examples": [
+                {
+                  "type": "example",
+                  "language": "javascript",
+                  "example": "var myMap = toLookup('id', [\n {\n   id:'derp',\n   field: 'derp'\n },\n {\n   id:'dog',\n   field: 'dog'\n },\n {\n   id:'cat',\n   field: 'cat'\n }\n]);\nmyMap === {\n 'derp': {\n   id:'derp',\n   field: 'derp'\n },\n 'dog': {\n   id:'dog',\n   field: 'dog'\n },\n 'cat': {\n   id:'cat',\n   field: 'cat'\n }\n};"
+                }
+              ]
+            }
+          ],
+          "properties": []
+        }
+      ]
+    }
+  ]
+}

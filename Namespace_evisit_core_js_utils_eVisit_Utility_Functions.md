@@ -1,0 +1,1 @@
+## <a href="Namespace_evisit_core_js_utils_eVisit_Utility_Functions.md#namespace-utils eVisit Utility Functions"></a>namespace utils eVisit Utility Functions

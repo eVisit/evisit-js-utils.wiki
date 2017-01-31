@@ -1,0 +1,1 @@
+## <a href="Namespace_evisit_core_js_data.md#namespace-data"></a>namespace data
