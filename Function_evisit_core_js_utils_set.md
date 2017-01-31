@@ -1,4 +1,4 @@
-### <a href="Function_evisit_core_js_utils_set.md#function-set"></a>function set(obj, path, value)
+### <a href="#function-set"></a>function set(obj, path, value)
 > #### Parameters
 >  * **obj** 
 >    * (<i>Object</i>) <a href="Type_evisit_core_js_utils_set_obj_object.md#type-Object">&gt;&gt;&gt;</a> Object to set property on

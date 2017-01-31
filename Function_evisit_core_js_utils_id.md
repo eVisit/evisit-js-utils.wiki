@@ -1,4 +1,4 @@
-### <a href="Function_evisit_core_js_utils_id.md#function-id"></a>function id(obj[, <i>set</i>])
+### <a href="#function-id"></a>function id(obj[, <i>set</i>])
 > #### Parameters
 >  * **obj** 
 >    * (<i>Object</i>) <a href="Type_evisit_core_js_utils_id_obj_object.md#type-Object">&gt;&gt;&gt;</a> Object to get / set id from

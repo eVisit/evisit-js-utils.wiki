@@ -1,4 +1,4 @@
-### <a href="Function_evisit_core_js_utils_remove.md#function-remove"></a>function remove(obj, path)
+### <a href="#function-remove"></a>function remove(obj, path)
 > #### Parameters
 >  * **obj** 
 >    * (<i>Object</i>) <a href="Type_evisit_core_js_utils_remove_obj_object.md#type-Object">&gt;&gt;&gt;</a> Object to remove property from

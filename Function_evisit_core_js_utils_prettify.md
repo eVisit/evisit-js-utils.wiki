@@ -1,4 +1,4 @@
-### <a href="Function_evisit_core_js_utils_prettify.md#function-prettify"></a>function prettify(str[, <i>allWords</i>])
+### <a href="#function-prettify"></a>function prettify(str[, <i>allWords</i>])
 > #### Parameters
 >  * **str** 
 >    * (<i>String</i>) String to modify

@@ -1,4 +1,4 @@
-### <a href="Function_evisit_core_js_utils_aliases.md#function-aliases"></a>function aliases(obj[, <i>set</i>])
+### <a href="#function-aliases"></a>function aliases(obj[, <i>set</i>])
 > #### Parameters
 >  * **obj** 
 >    * (<i>Object</i>) <a href="Type_evisit_core_js_utils_aliases_obj_object.md#type-Object">&gt;&gt;&gt;</a> Object to get / set aliases from

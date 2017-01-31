@@ -1,4 +1,4 @@
-### <a href="Function_evisit_core_js_utils_getmetans.md#function-getMetaNS"></a>function getMetaNS(obj, namespace, path[, <i>defaultValue</i>])
+### <a href="#function-getMetaNS"></a>function getMetaNS(obj, namespace, path[, <i>defaultValue</i>])
 > #### Parameters
 >  * **obj** 
 >    * (<i>Object</i>) <a href="Type_evisit_core_js_utils_getmetans_obj_object.md#type-Object">&gt;&gt;&gt;</a> Object to get meta property from

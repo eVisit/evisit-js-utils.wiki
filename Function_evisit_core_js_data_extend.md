@@ -1,4 +1,4 @@
-### <a href="Function_evisit_core_js_data_extend.md#function-extend"></a>function extend([<i>flags</i>[, <i>args...</i>]])
+### <a href="#function-extend"></a>function extend([<i>flags</i>[, <i>args...</i>]])
 > #### Parameters
 >  * **flags** <i>[optional]</i>
 >    * (<i>Object</i>) <a href="Type_evisit_core_js_data_extend_flags_object.md#type-Object">&gt;&gt;&gt;</a> Will be considered the first of <b>args</b>

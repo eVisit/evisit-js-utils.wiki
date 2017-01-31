@@ -1,4 +1,4 @@
-### <a href="Function_evisit_core_js_utils_setmetans.md#function-setMetaNS"></a>function setMetaNS(obj, namespace, path, value)
+### <a href="#function-setMetaNS"></a>function setMetaNS(obj, namespace, path, value)
 > #### Parameters
 >  * **obj** 
 >    * (<i>Object</i>) <a href="Type_evisit_core_js_utils_setmetans_obj_object.md#type-Object">&gt;&gt;&gt;</a> Object to set meta property on

@@ -1,4 +1,4 @@
-### <a href="Function_evisit_core_js_data_tolookup.md#function-toLookup"></a>function toLookup(key, data)
+### <a href="#function-toLookup"></a>function toLookup(key, data)
 > #### Parameters
 >  * **key** 
 >    * (<i>String</i>) Key to match on all objects. If key is undefined or null, the index will be used instead.

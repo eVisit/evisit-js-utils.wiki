@@ -1,4 +1,4 @@
-### <a href="Function_evisit_core_js_utils_noe.md#function-noe"></a>function noe([<i>args...</i>])
+### <a href="#function-noe"></a>function noe([<i>args...</i>])
 > #### Parameters
 >  * **args...** <i>[optional]</i>
 >    * (<i>Object|String|Array|Number</i>) <a href="Type_evisit_core_js_utils_noe_args_object_string_array_number.md#type-Object|String|Array|Number">&gt;&gt;&gt;</a> Arguments to check

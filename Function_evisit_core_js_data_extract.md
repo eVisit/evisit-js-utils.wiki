@@ -1,4 +1,4 @@
-### <a href="Function_evisit_core_js_data_extract.md#function-extract"></a>function extract(key[, <i>args...</i>])
+### <a href="#function-extract"></a>function extract(key[, <i>args...</i>])
 > #### Parameters
 >  * **key** 
 >    * (<i>String</i>) Key to extract from all objects

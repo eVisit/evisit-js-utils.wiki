@@ -1,1 +1,4 @@
-## <a href="Namespace_evisit_core_js_data.md#namespace-data"></a>namespace data
+## <a href="#namespace-data"></a>namespace data
+* (<i>function</i>) <a href="Function_evisit_core_js_data_extend">extend</a>
+* (<i>function</i>) <a href="Function_evisit_core_js_data_extract">extract</a>
+* (<i>function</i>) <a href="Function_evisit_core_js_data_tolookup">toLookup</a>

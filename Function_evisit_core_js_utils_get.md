@@ -1,4 +1,4 @@
-### <a href="Function_evisit_core_js_utils_get.md#function-get"></a>function get(obj, path[, <i>defaultValue</i>])
+### <a href="#function-get"></a>function get(obj, path[, <i>defaultValue</i>])
 > #### Parameters
 >  * **obj** 
 >    * (<i>Object</i>) <a href="Type_evisit_core_js_utils_get_obj_object.md#type-Object">&gt;&gt;&gt;</a> Object to get property from

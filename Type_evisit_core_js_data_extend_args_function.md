@@ -1,4 +1,4 @@
-### <a href="Type_evisit_core_js_data_extend_args_function.md#type-Function"></a>(Function) parameter args...(key, value, src, dstValue, dst)
+### <a href="#type-Function"></a>(Function) parameter args...(key, value, src, dstValue, dst)
 > #### Parameters
 >  * **key** 
 >    * (<i>String</i>) Key of object(s) being copied

@@ -1,4 +1,4 @@
-### <a href="Function_evisit_core_js_utils_removemetans.md#function-removeMetaNS"></a>function removeMetaNS(obj, namespace, path)
+### <a href="#function-removeMetaNS"></a>function removeMetaNS(obj, namespace, path)
 > #### Parameters
 >  * **obj** 
 >    * (<i>Object</i>) <a href="Type_evisit_core_js_utils_removemetans_obj_object.md#type-Object">&gt;&gt;&gt;</a> Object to remove meta property from

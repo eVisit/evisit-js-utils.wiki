@@ -1,4 +1,4 @@
-### <a href="Function_evisit_core_js_utils_removemeta.md#function-removeMeta"></a>function removeMeta(obj, path)
+### <a href="#function-removeMeta"></a>function removeMeta(obj, path)
 > #### Parameters
 >  * **obj** 
 >    * (<i>Object</i>) <a href="Type_evisit_core_js_utils_removemeta_obj_object.md#type-Object">&gt;&gt;&gt;</a> Object to remove meta property from
