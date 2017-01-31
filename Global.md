@@ -1,1 +1,1 @@
-<a href="Global.md#namespace-devoir"></a>
+<a href="Global.md#namespace-evisit-core-js"></a>
