@@ -14,7 +14,7 @@
 > 
 > 
 > #### See Also
->  * <a href="Function_evisit_core_js_utils_get.md#parameter-set">evisit-core-js.set</a>
+>  * <a href="Function_evisit_core_js_utils_get.md#parameter-set">set</a>
 > 
 > #### Examples
 >  ```javascript

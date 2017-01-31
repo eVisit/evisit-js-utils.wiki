@@ -12,7 +12,7 @@
 > 
 > 
 > #### See Also
->  * <a href="Function_evisit_core_js_utils_removemeta.md#function-setMeta">evisit-core-js.setMeta</a>
+>  * <a href="Function_evisit_core_js_utils_removemeta.md#function-setMeta">setMeta</a>
 > 
 > 
 ---

@@ -316,23 +316,23 @@
               "see": [
                 {
                   "type": "see",
-                  "path": "evisit-core-js.getMeta",
-                  "fullPath": "evisit-core-js.getMeta"
+                  "path": "getMeta",
+                  "fullPath": "getMeta"
                 },
                 {
                   "type": "see",
-                  "path": "evisit-core-js.setMeta",
-                  "fullPath": "evisit-core-js.setMeta"
+                  "path": "setMeta",
+                  "fullPath": "setMeta"
                 },
                 {
                   "type": "see",
-                  "path": "evisit-core-js.get",
-                  "fullPath": "evisit-core-js.get"
+                  "path": "get",
+                  "fullPath": "get"
                 },
                 {
                   "type": "see",
-                  "path": "evisit-core-js.set",
-                  "fullPath": "evisit-core-js.set"
+                  "path": "set",
+                  "fullPath": "set"
                 }
               ]
             },
@@ -381,13 +381,13 @@
               "see": [
                 {
                   "type": "see",
-                  "path": "evisit-core-js.getMeta",
-                  "fullPath": "evisit-core-js.getMeta"
+                  "path": "getMeta",
+                  "fullPath": "getMeta"
                 },
                 {
                   "type": "see",
-                  "path": "evisit-core-js.setMeta",
-                  "fullPath": "evisit-core-js.setMeta"
+                  "path": "setMeta",
+                  "fullPath": "setMeta"
                 }
               ]
             },
@@ -677,8 +677,8 @@
               "see": [
                 {
                   "type": "see",
-                  "path": "evisit-core-js.set",
-                  "fullPath": "evisit-core-js.set"
+                  "path": "set",
+                  "fullPath": "set"
                 }
               ],
               "examples": [
@@ -746,8 +746,8 @@
               "see": [
                 {
                   "type": "see",
-                  "path": "evisit-core-js.get",
-                  "fullPath": "evisit-core-js.get"
+                  "path": "get",
+                  "fullPath": "get"
                 }
               ],
               "notes": [
@@ -806,8 +806,8 @@
               "see": [
                 {
                   "type": "see",
-                  "path": "evisit-core-js.set evisit-core-js.get",
-                  "fullPath": "evisit-core-js.set evisit-core-js.get"
+                  "path": "set evisit-core-js.get",
+                  "fullPath": "set evisit-core-js.get"
                 }
               ],
               "examples": [
@@ -876,8 +876,8 @@
               "see": [
                 {
                   "type": "see",
-                  "path": "evisit-core-js.setMeta",
-                  "fullPath": "evisit-core-js.setMeta"
+                  "path": "setMeta",
+                  "fullPath": "setMeta"
                 }
               ]
             },
@@ -938,8 +938,8 @@
               "see": [
                 {
                   "type": "see",
-                  "path": "evisit-core-js.getMeta",
-                  "fullPath": "evisit-core-js.getMeta"
+                  "path": "getMeta",
+                  "fullPath": "getMeta"
                 }
               ]
             },
@@ -988,8 +988,8 @@
               "see": [
                 {
                   "type": "see",
-                  "path": "evisit-core-js.setMeta",
-                  "fullPath": "evisit-core-js.setMeta"
+                  "path": "setMeta",
+                  "fullPath": "setMeta"
                 }
               ]
             },
@@ -1063,13 +1063,13 @@
               "see": [
                 {
                   "type": "see",
-                  "path": "evisit-core-js.getMeta",
-                  "fullPath": "evisit-core-js.getMeta"
+                  "path": "getMeta",
+                  "fullPath": "getMeta"
                 },
                 {
                   "type": "see",
-                  "path": "evisit-core-js.setMeta",
-                  "fullPath": "evisit-core-js.setMeta"
+                  "path": "setMeta",
+                  "fullPath": "setMeta"
                 }
               ]
             },
@@ -1142,8 +1142,8 @@
               "see": [
                 {
                   "type": "see",
-                  "path": "evisit-core-js.getMeta",
-                  "fullPath": "evisit-core-js.getMeta"
+                  "path": "getMeta",
+                  "fullPath": "getMeta"
                 }
               ]
             },
@@ -1204,8 +1204,8 @@
               "see": [
                 {
                   "type": "see",
-                  "path": "evisit-core-js.removeMeta",
-                  "fullPath": "evisit-core-js.removeMeta"
+                  "path": "removeMeta",
+                  "fullPath": "removeMeta"
                 }
               ]
             }

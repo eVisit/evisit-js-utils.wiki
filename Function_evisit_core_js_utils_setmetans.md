@@ -16,7 +16,7 @@
 > 
 > 
 > #### See Also
->  * <a href="Function_evisit_core_js_utils_setmetans.md#function-getMeta">evisit-core-js.getMeta</a>
+>  * <a href="Function_evisit_core_js_utils_setmetans.md#function-getMeta">getMeta</a>
 > 
 > 
 ---

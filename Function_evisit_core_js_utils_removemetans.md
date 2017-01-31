@@ -14,7 +14,7 @@
 > 
 > 
 > #### See Also
->  * <a href="Function_evisit_core_js_utils_removemetans.md#function-removeMeta">evisit-core-js.removeMeta</a>
+>  * <a href="Function_evisit_core_js_utils_removemetans.md#function-removeMeta">removeMeta</a>
 > 
 > 
 ---

@@ -17,7 +17,7 @@
 >  * With empty array notation in a specified path (i.e my.array.key[]) the value will be appended to the array specified
 > 
 > #### See Also
->  * <a href="Function_evisit_core_js_utils_set.md#function-get">evisit-core-js.get</a>
+>  * <a href="Function_evisit_core_js_utils_set.md#function-get">get</a>
 > 
 > #### Examples
 >  ```javascript
