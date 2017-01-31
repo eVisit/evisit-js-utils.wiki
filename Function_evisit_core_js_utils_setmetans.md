@@ -1,7 +1,7 @@
 ### <a href="#function-setMetaNS"></a>function setMetaNS(obj, namespace, path, value)
 > #### Parameters
 >  * **obj** 
->    * (<i>Object</i>) <a href="Type_evisit_core_js_utils_setmetans_obj_object.md#type-Object">&gt;&gt;&gt;</a> Object to set meta property on
+>    * (<i>Object</i>) <a href="Type_evisit_core_js_utils_setmetans_obj_object#type-Object">&gt;&gt;&gt;</a> Object to set meta property on
 >  * **namespace** 
 >    * (<i>String</i>) Namespace to store meta property in
 >  * **path** 
@@ -16,7 +16,7 @@
 > 
 > 
 > #### See Also
->  * <a href="Function_evisit_core_js_utils_setmetans.md#function-getMeta">getMeta</a>
+>  * <a href="Function_evisit_core_js_utils_getmeta#function-getMeta">getMeta</a>
 > 
 > 
 ---

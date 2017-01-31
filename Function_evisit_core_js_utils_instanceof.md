@@ -1,7 +1,7 @@
 ### <a href="#function-instanceOf"></a>function instanceOf(obj, types...)
 > #### Parameters
 >  * **obj** 
->    * (<i>Object</i>) <a href="Type_evisit_core_js_utils_instanceof_obj_object.md#type-Object">&gt;&gt;&gt;</a> Object to check
+>    * (<i>Object</i>) <a href="Type_evisit_core_js_utils_instanceof_obj_object#type-Object">&gt;&gt;&gt;</a> Object to check
 >  * **types...** 
 >    * (<i>String|Constructor</i>) Data type(s) to check against
 > 

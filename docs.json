@@ -678,14 +678,14 @@
                 {
                   "type": "see",
                   "path": "set",
-                  "fullPath": "set"
+                  "fullPath": "function:set"
                 }
               ],
               "examples": [
                 {
                   "type": "example",
                   "language": "javascript",
-                  "example": "var obj = {hello: {world: \"!!!\"}, arr:[[1,2],3,4,5]};\nevisit-core-js.get(obj, 'hello.world'); //!!!\nevisit-core-js.get(obj, \"some.key.that.doesn't.exist\", 'not found'); //not found\nevisit-core-js.get(obj, \"arr[0][0]\"); //1\nevisit-core-js.get(obj, \"arr[1]\"); //3"
+                  "example": "var obj = {hello: {world: \"!!!\"}, arr:[[1,2],3,4,5]};\nutils.get(obj, 'hello.world'); //!!!\nutils.get(obj, \"some.key.that.doesn't.exist\", 'not found'); //not found\nutils.get(obj, \"arr[0][0]\"); //1\nutils.get(obj, \"arr[1]\"); //3"
                 }
               ]
             },
@@ -757,7 +757,7 @@
                 {
                   "type": "example",
                   "language": "javascript",
-                  "example": "var obj = {};\nevisit-core-js.set(obj, 'hello.world', '!!!'); //hello.world\nevisit-core-js.set(set, \"arr[]\", [1]); //arr[0]\nevisit-core-js.set(obj, \"arr[0][1]\", 2); //arr[0][1]\nevisit-core-js.set(obj, \"arr[]\", 3); //arr[1]"
+                  "example": "var obj = {};\nutils.set(obj, 'hello.world', '!!!'); //hello.world\nutils.set(set, \"arr[]\", [1]); //arr[0]\nutils.set(obj, \"arr[0][1]\", 2); //arr[0][1]\nutils.set(obj, \"arr[]\", 3); //arr[1]"
                 }
               ]
             },
@@ -806,15 +806,15 @@
               "see": [
                 {
                   "type": "see",
-                  "path": "set evisit-core-js.get",
-                  "fullPath": "set evisit-core-js.get"
+                  "path": "get",
+                  "fullPath": "get"
                 }
               ],
               "examples": [
                 {
                   "type": "example",
                   "language": "javascript",
-                  "example": "var obj = {hello: {world: \"!!!\"}, arr:[[1,2],3,4,5]};\nevisit-core-js.remove(obj, 'hello.world'); //obj === {hello: {}, arr:[[1,2],3,4,5]}"
+                  "example": "var obj = {hello: {world: \"!!!\"}, arr:[[1,2],3,4,5]};\nutils.remove(obj, 'hello.world'); //obj === {hello: {}, arr:[[1,2],3,4,5]}"
                 }
               ]
             },

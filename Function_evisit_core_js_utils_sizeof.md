@@ -1,7 +1,7 @@
 ### <a href="#function-sizeOf"></a>function sizeOf(obj)
 > #### Parameters
 >  * **obj** 
->    * (<i>Object|String|Array</i>) <a href="Type_evisit_core_js_utils_sizeof_obj_object_string_array.md#type-Object|String|Array">&gt;&gt;&gt;</a> Object, Array, or String to report size on
+>    * (<i>Object|String|Array</i>) <a href="Type_evisit_core_js_utils_sizeof_obj_object_string_array#type-Object|String|Array">&gt;&gt;&gt;</a> Object, Array, or String to report size on
 > 
 > #### Return value
 > * (<i>Number</i>) Size / length of object

@@ -12,7 +12,7 @@
 > This takes an Array and returns a reference map for quick lookup.
 > 
 > #### See Also
->  * <a href="Function_evisit_core_js_data_tolookup.md#function-extract">evisit-core-js.data.extract</a>
+>  * <a href="Function_evisit_core_js_data_extract#function-extract">evisit-core-js.data.extract</a>
 > 
 > #### Examples
 >  ```javascript

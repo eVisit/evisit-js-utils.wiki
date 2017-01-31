@@ -3,7 +3,7 @@
 >  * **key** 
 >    * (<i>String</i>) Key to extract from all objects
 >  * **args...** <i>[optional]</i>
->    * (<i>Object</i>) <a href="Type_evisit_core_js_data_extract_args_object.md#type-Object">&gt;&gt;&gt;</a> Array(s) to extract from
+>    * (<i>Object</i>) <a href="Type_evisit_core_js_data_extract_args_object#type-Object">&gt;&gt;&gt;</a> Array(s) to extract from
 > 
 > #### Return value
 > * (<i>Object</i>) Array of extracted properties. If the property wasn't found the array element will be 'undefined'.
@@ -13,7 +13,7 @@
 > 
 > #### See Also
 >  * 
->  * <a href="Function_evisit_core_js_data_extract.md#function-toLookup">evisit-core-js.data.toLookup</a>
+>  * <a href="Function_evisit_core_js_data_tolookup#function-toLookup">evisit-core-js.data.toLookup</a>
 > 
 > #### Examples
 >  ```javascript

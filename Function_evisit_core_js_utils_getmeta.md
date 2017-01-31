@@ -1,7 +1,7 @@
 ### <a href="#function-getMeta"></a>function getMeta(obj, path[, <i>defaultValue</i>])
 > #### Parameters
 >  * **obj** 
->    * (<i>Object</i>) <a href="Type_evisit_core_js_utils_getmeta_obj_object.md#type-Object">&gt;&gt;&gt;</a> Object to get meta property from
+>    * (<i>Object</i>) <a href="Type_evisit_core_js_utils_getmeta_obj_object#type-Object">&gt;&gt;&gt;</a> Object to get meta property from
 >  * **path** 
 >    * (<i>String</i>) Dot notation path to evaluate
 >  * **defaultValue** <i>[optional]</i>
@@ -14,7 +14,7 @@
 > 
 > 
 > #### See Also
->  * <a href="Function_evisit_core_js_utils_getmeta.md#function-setMeta">setMeta</a>
+>  * <a href="Function_evisit_core_js_utils_setmeta#function-setMeta">setMeta</a>
 > 
 > 
 ---
