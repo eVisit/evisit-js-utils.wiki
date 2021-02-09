@@ -1,4 +1,4 @@
-### <a href="#function-defineROProperty"></a>function defineROProperty(obj, name, value[, get[, set]])
+### <a href="#function-defineROProperty"></a>function defineROProperty(obj, name, value[, get])
 > #### Parameters
 >  * **obj** 
 >    * (<i>Object</i>) The object on which to define the property.
@@ -8,8 +8,6 @@
 >    * (<i>*</i>) The value associated with the property. Ignored if `get` or `set` is specified.
 >  * **get** <i>[optional]</i>
 >    * (<i>Function</i>) A function which serves as a getter for the property.
->  * **set** <i>[optional]</i>
->    * (<i>Function</i>) A function which serves as a setter for the property.
 > 
 > #### Return value
 > * (<i>undefined</i>) always returns undefined
