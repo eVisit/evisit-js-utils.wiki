@@ -12,7 +12,10 @@
 > Deep compare two or more objects against each other to see if they are equal or not
 >
 > #### Notes
-> If an object doesn't have the default Object.prototype.constructor (isn't a plain object) then the object is tested for strict equality and the .toString() between both objects is compared
+> If an object doesn't have the default Object.prototype.constructor (isn't a plain object) then the object is tested for strict equality and the .toString() between both objects is compared.
 >
+> #### See Also
+>  * <a href="Function_evisit_core_js_utils_expectType#function-expectType">expectType</a>
+> 
 > 
 ---
